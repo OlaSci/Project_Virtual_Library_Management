@@ -1,0 +1,40 @@
+{
+  "books": [
+    {
+      "title": "Gargantua",
+      "author": "Rabelais",
+      "pub_year": 1534,
+      "id": "RAB123",
+      "status": "Available"
+    }
+  ],
+  "users": [
+    {
+      "name": "Alex",
+      "id": "Alex45"
+    }
+  ],
+  "loans": [
+    {
+      "user_id": "Alex45",
+      "book_id": "RAB123",
+      "loan_date": "04 11 2024",
+      "loan_state": "Available",
+      "late": false
+    },
+    {
+      "user_id": "Alex45",
+      "book_id": "RAB123",
+      "loan_date": "14 08 2002",
+      "loan_state": "Available",
+      "late": true
+    },
+    {
+      "user_id": "Alex45",
+      "book_id": "RAB123",
+      "loan_date": "14 08 -2000",
+      "loan_state": "Reserved",
+      "late": false
+    }
+  ]
+}
